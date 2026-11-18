@@ -79,3 +79,4 @@ venv/
 
 # macOS
 .DS_Store
+/Debug/
